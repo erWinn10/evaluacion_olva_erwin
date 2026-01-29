@@ -9,6 +9,7 @@ use Illuminate\Validation\Rule;
 
 class UsuarioController extends Controller
 {
+
     public function index(Request $request)
     {
         $query = Usuario::query();
